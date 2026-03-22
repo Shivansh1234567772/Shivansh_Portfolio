@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Shivansh Mishra | Portfolio</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    background:#0d0d0d;
+    color:white;
+}
+
+/* Navbar */
+nav{
+    display:flex;
+    justify-content:space-between;
+    padding:20px 8%;
+    background:#111;
+    position:sticky;
+    top:0;
+    z-index:1000;
+}
+
+.logo{
+    font-size:24px;
+    font-weight:700;
+}
+
+.logo span{
+    color:#ff004f;
+}
+
+nav ul{
+    display:flex;
+    gap:25px;
+    list-style:none;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+    transition:.3s;
+}
+
+nav a:hover{
+    color:#ff004f;
+}
+
+/* Hero */
+.hero{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    padding:80px 8%;
+    flex-wrap:wrap;
+}
+
+.hero-text h1{
+    font-size:48px;
+}
+
+.hero-text span{
+    color:#ff004f;
+}
+
+/* Sections */
+section{
+    padding:70px 8%;
+}
+
+.section-title{
+    font-size:36px;
+    margin-bottom:30px;
+}
+
+/* Footer */
+footer{
+    text-align:center;
+    padding:30px;
+    background:#111;
+    margin-top:40px;
+}
+
+@media(max-width:768px){
+    .hero{
+        flex-direction:column;
+        text-align:center;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- ✅ Navbar -->
+<nav>
+    <div class="logo">Portfo<span>lio</span></div>
+    <ul>
+        <li><a href="shivansh_portfolio.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="education.html">Education</a></li>
+        <li><a href="Experience.html">Experience</a></li>
+        <li><a href="project.html">Projects</a></li>
+        <li><a href="certificate.html">Certificates</a></li>
+        <li><a href="achievemene.html">Achievements</a></li>
+        <li><a href="Skills.html">Skills</a></li>
+        <li><a href="contact.html">Contact</a></li>
+    </ul>
+</nav>
+
+<!-- ✅ Hero Section -->
+<section class="hero">
+    <div class="hero-text">
+        <p>Hello, I'm</p>
+        <h1>Shivansh <span>Mishra</span></h1>
+
+        <p>
+            LinkedIn:
+            <a href="https://www.linkedin.com/in/shivansh-misrha-858659303" target="_blank" style="color:#ff004f;">
+                View Profile
+            </a>
+        </p>
+
+        <p>
+            GitHub:
+            <a href="https://github.com/Shivansh1234567772" target="_blank" style="color:#ff004f;">
+                Profile
+            </a>
+        </p>
+
+        <p>
+            LeetCode:
+            <a href="https://leetcode.com/u/RrqjlDWVXm/" target="_blank" style="color:#ff004f;">
+                View LeetCode
+            </a>
+        </p>
+    </div>
+</section>
+
+<!-- ✅ About -->
+<section id="about">
+    <h2 class="section-title">Profile Summary</h2>
+
+    <p>
+        Motivated technical professional with strong problem-solving abilities and
+        experience in improving system efficiency while delivering dependable solutions.
+        Currently pursuing B.Tech in Artificial Intelligence & Machine Learning.
+    </p>
+
+    <p>
+        Enthusiastic B.Tech student specializing in Artificial Intelligence and Machine Learning
+        with strong foundations in Data Structures, Machine Learning, and Full-Stack Development.
+        Experienced in building real-world projects such as Fake News Detection and Crowd Monitoring
+        systems using Python, Java, React.js, and Node.js. Proficient in problem solving, version
+        control with Git/GitHub, and data-driven development. Seeking opportunities to contribute
+        to innovative teams while continuously enhancing technical and analytical skills.
+    </p>
+
+    <br>
+
+    <p><b>Date of Birth:</b> 01 November 2007</p>
+    <p><b>Birth Place:</b> Saton, Kaushambi, Uttar Pradesh, India</p>
+</section>
+
+</body>
+</html>

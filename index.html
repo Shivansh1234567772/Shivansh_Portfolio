@@ -1,0 +1,452 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Shivansh Mishra | Portfolio</title><nav>
+    <div class="logo">Portfo<span>lio</span></div>
+    
+    <ul>
+        
+        <li><a href="shivansh_portfolio.html">Home</a></li>
+        <li><a href="about.html">About</a></li>
+        <li><a href="education.html">Education</a></li>
+        <li><a href="Experience.html">Experience</a></li>
+        <li><a href="project.html">Projects</a></li>
+        <li><a href="certificate.html">Certificates</a></li>
+        <li><a href="achievemene.html">Achievements</a></li>
+      <li><a href="Skills.html">Skills</a></li>
+        <li><a href="contact.html">Contact</a></li></ul>
+    
+</nav>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    background:#0d0d0d;
+    color:white;
+}
+
+/* Navbar */
+nav{
+    display:flex;
+    justify-content:space-between;
+    padding:20px 8%;
+    background:#111;
+    position:sticky;
+    top:0;
+}
+
+.logo{
+    font-size:24px;
+    font-weight:700;
+}
+
+.logo span{
+    color:#ff004f;
+}
+
+nav ul{
+    display:flex;
+    gap:25px;
+    list-style:none;
+}
+
+nav a{
+    color:white;
+    text-decoration:none;
+}
+
+/* Hero */
+.hero{
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    padding:80px 8%;
+    flex-wrap:wrap;
+}
+
+.hero-text h1{
+    font-size:48px;
+}
+
+.hero-text span{
+    color:#ff004f;
+}
+
+.btn{
+    display:inline-block;
+    margin-top:20px;
+    padding:10px 25px;
+    background:#ff004f;
+    border-radius:25px;
+    color:white;
+    text-decoration:none;
+}
+
+/* Sections */
+section{
+    padding:70px 8%;
+}
+
+.section-title{
+    font-size:36px;
+    margin-bottom:30px;
+}
+
+/* Cards */
+.card-container{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:20px;
+}
+
+.card{
+    background:#161616;
+    padding:25px;
+    border-radius:12px;
+    transition:.3s;
+}
+
+.card:hover{
+    transform:translateY(-5px);
+}
+
+/* Skills */
+.skills span{
+    display:inline-block;
+    background:#ff004f;
+    padding:6px 14px;
+    margin:5px;
+    border-radius:20px;
+    font-size:14px;
+}
+
+/* Footer */
+footer{
+    text-align:center;
+    padding:30px;
+    background:#111;
+    margin-top:40px;
+}
+
+@media(max-width:768px){
+    .hero{
+        flex-direction:column;
+        text-align:center;
+    }
+}
+
+</style>
+</head>
+
+<body>
+
+
+
+<!-- Hero -->
+<div class="hero">
+    <div class="hero-text">
+        <p>Hello, I'm</p>
+        <h1>Shivansh <span>Mishra</span></h1>
+        
+        <p>
+    LinkedIn:
+    <a href="https://www.linkedin.com/in/shivansh-misrha-858659303"
+       target="_blank"
+       style="color:#ff004f; text-decoration:none;">
+       View Profile
+    </a>
+</p>
+
+        
+GitHub:
+<a href="https://github.com/Shivansh1234567772"
+   target="_blank"
+   style="color:#ff004f; text-decoration:none;">
+  Visit GitHub
+</a>
+<p>
+LeetCode:
+<a href="https://leetcode.com/u/RrqjlDWVXm/"
+   target="_blank"
+   style="color:#ff004f; text-decoration:none;">
+   Visit LeetCode
+</a>
+</p>
+
+
+
+    </div>
+</div>
+
+<!-- About -->
+<section id="about">
+    <h2 class="section-title">Profile Summary</Summary></h2>
+    <p>
+        Motivated technical professional with strong problem-solving abilities and
+        experience in improving system efficiency while delivering dependable solutions.
+        Currently pursuing B.Tech in Artificial Intelligence & Machine Learning.
+    </p>
+</section>
+
+<!-- Education -->
+<section>
+    <h2 class="section-title">Education</h2>
+    <div class="card">
+        <p><b>B.Tech AI & ML (86%)</b><br>
+        Axis Institute of Technology and Management, Kanpur<br>
+        AKTU (2023–2027)</p>
+    </div>
+</section>
+<!-- Experience / Internship -->
+<section id="experience">
+    <h2 class="section-title">Internship </h2>
+
+    <div class="card">
+        <h3>Embedded System Developer Intern</h3>
+        <p><b>Duration:</b> July 2024 – September 2024</p>
+        <p>
+            Worked in a technology-driven organization focused on embedded
+            systems and hardware–software integration. Gained hands-on
+            experience in real-world hardware and software development,
+            strengthening practical engineering skills.
+        </p>
+          <a href="https://www.linkedin.com/posts/shivansh-misrha-858659303_activity-7238558643799908353-Pkme"
+       target="_blank"
+       class="btn">View Post</a>
+    </div>
+    <div class="card">
+        <h2 class="section-title">BootCamp </h2>
+            <h3>DSA BootCamp - Unstop (2025)</h3>
+            <p>
+                Completed a 30-day Data Structures & Algorithms bootcamp
+                with hands-on coding and daily problem solving.
+            </p> <a href="https://unstop.com/certificate-preview/300f1cd4-9bc6-4eb9-bf32-fde073b32416?utm_campaign=" target="_blank" class="btn">View Certificate</a>
+        </div>
+            
+
+
+
+
+
+
+<!-- Projects -->
+<section id="projects">
+    <h2 class="section-title">Projects</h2>
+    <div class="card-container">
+
+        <div class="card">
+            <h3>Crowd Monitoring System</h3>
+            <p>
+                Implemented YOLO-based object detection with live camera/video input
+                to enhance public safety and smart surveillance.
+                <a href="https://github.com/Shivansh1234567772/density-detector" target="_blank" class="btn">View Project</a>
+            </p>
+        </div>
+
+        <div class="card">
+            <h3>Fake News Detector</h3>
+            <p>
+                Built NLP-based fake news detection using Python, Scikit-learn,
+                TensorFlow, NLTK and Pandas.
+                <a href="https://github.com/Shivansh1234567772/Fake-News-Detection" target="_blank" class="btn">View Project</a>
+            </p>
+        </div>
+        <div class="card">
+    <h3>Smart Attendance System</h3>
+    <p>
+        Developed an AI-based smart attendance system to automate
+        student presence tracking. The system improves accuracy
+        and reduces manual effort using modern technologies.
+    </p>
+
+    <a href="https://github.com/Shivansh1234567772/Smart-Attendence-e-main"
+       target="_blank"
+       class="btn">
+       View Project
+    </a>
+</div>
+
+    </div>
+    
+</section>
+
+
+
+<!-- Certifications -->
+<section id="certifications">
+    <h2 class="section-title">Certifications & Extra-Curricular</h2>
+    <div class="card-container">
+        <div class="card">
+    <h3>Data Visualisation: Empowering Business with Effective Insights – Forage (2026)</h3>
+    <p>
+        Completed practical tasks including framing business scenarios,
+        choosing appropriate visuals, creating effective dashboards,
+        and communicating analytical insights.
+    </p>
+
+    <a href="https://www.theforage.com/completion-certificates/ifobHAoMjQs9s6bKS/MyXvBcppsW2FkNYCX_ifobHAoMjQs9s6bKS_69946bd7fc9eb22377742dbf_1771335433887_completion_certificate.pdf" target="_blank" class="btn">View Certificate</a>
+</div>
+
+
+        
+
+        <div class="card">
+            <h3>Artificial Intelligence - IBM (2025)</h3>
+            <p>
+                Learned key AI concepts including bias & fairness,
+                privacy and data protection.
+            </p>
+             <a href="https://www.credly.com/badges/c0ee9271-274c-478a-889b-54ad8ce5a844/linked_in_profile"
+               target="_blank"
+               class="btn">View Certificate</a>
+        </div>
+
+        <div class="card">
+            <h3>Oracle Java Foundation (2025)</h3>
+            <p>
+                Built strong programming fundamentals and improved
+                problem-solving skills using Java.
+            </p>
+            <a href="https://mylearn.oracle.com/ou/learning-path/oracle-java-foundations/79726"
+       target="_blank"
+       class="btn">View Learning Path</a>
+        </div>
+
+        <div class="card">
+            <h3>Microsoft Power BI - UniAthena (2025)</h3>
+            <p>
+                Gained skills in data analysis, visualization and
+                business intelligence using Power BI.
+            </p>
+            <a href="Shivansh_CR920_certificate.pdf"
+       target="_blank"
+       class="btn">View Certificate</a>
+        </div>
+
+        <div class="card">
+            <h3>Tech Camp - Ed Skills (2024)</h3>
+            <p>
+                Participated in Google for Developers collaborative
+                tech training program.
+            </p>
+            <a href="https://www.linkedin.com/posts/shivansh-misrha-858659303_activity-7278737508446679040-LtGY"
+       target="_blank"
+       class="btn">
+       🔗 View Certificate
+    </a>
+        </div>
+        <div class="card">
+            <h3>Basics of Data Science - UniAthena (2025)</h3>
+            <p>
+                Gained practical experience in building ML models,
+                data analysis, and real-world problem solving.
+            </p><a href="Shivansh_CR1061_certificate.pdf"
+       target="_blank"
+       class="btn">View Certificate</a>
+
+        </div>
+
+    </div>
+</section>
+
+<!-- Achievements -->
+<section id="achievements">
+    <h2 class="section-title">Achievements</h2>
+    <div class="card">
+        <h3>AxisHackSprit 2025</h3>
+        <p>
+            Secured Top 10 Finalist position in a national-level hackathon,
+            demonstrating strong innovation and teamwork skills.
+        </p>
+        <a href="https://unstop.com/certificate-preview/84404964-9506-429d-b1e5-684b5369386a"
+         target="_blank"
+         class="btn btn-primary w-100">
+        <i class="fas fa-eye"></i> View Certificate
+      </a>
+    </div>
+</section>
+
+<!-- Skills -->
+<section id="skills">
+    <h2 class="section-title">Skills</h2>
+
+    <div class="card-container">
+
+        <!-- Programming Languages -->
+        <div class="card">
+            <h3>Programming Languages</h3>
+            <div class="skills">
+                <span>Java</span>
+                <span>Python</span>
+                <span>JavaScript</span>
+                <span>SQL</span>
+                <span>C</span>
+ <span>MONGO DB</span>
+            </div>
+        </div>
+
+        
+        <div class="card">
+    <h3>Frameworks & Libraries</h3>
+    <div class="skills">
+        <span>React JS</span>
+        <span>Node JS</span>
+        <span>TensorFlow</span>
+        <span>Scikit-learn</span>
+        <span>NLTK</span>
+        <span>OpenCV</span>
+        <span>Pandas</span>
+        <span>NumPy</span>
+    </div>
+</div>
+
+        <!-- Platforms & Tools -->
+        <div class="card">
+            <h3>Platforms & Tools</h3>
+            <div class="skills">
+                <span>Git & GitHub</span>
+                <span>MySQL</span>
+                <span>Power BI</span>
+                <span>VS Code</span>
+                <span>Jupyter Notebook</span>
+            </div>
+        </div>
+
+        <!-- Soft Skills -->
+        <div class="card">
+            <h3>Soft Skills</h3>
+            <div class="skills">
+                <span>Problem Solving</span>
+                <span>Communication</span>
+                <span>Teamwork</span>
+                <span>Leadership</span>
+                <span>Time Management</span>
+                <span>Adaptability</span>
+                <span>Critical Thinking</span>
+                <span>Quick Learner</span>
+            </div>
+        </div>
+
+    </div>
+</section>
+<footer>
+    <p>© 2025 Shivansh Mishra | Portfolio</p>
+</footer>
+
+
+
+    
+
+
+</html>
